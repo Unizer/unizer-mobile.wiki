@@ -8,8 +8,7 @@ Some of the documentation is stored in GoogleDocs, so you might need to ask for 
 * [Firebase Auth Error Codes](https://docs.google.com/spreadsheets/d/1FDn0rRRYjgXMwc_FIAxO7_cQh69q5VXgQt7Hmvyb1Sg/edit#gid=0)
 This sheet also contains the display i18n keys and values.
 
-* [Login using Provider state management]
-(https://medium.com/flutter-community/flutter-firebase-login-using-provider-package-54ee4e5083c7)
+* [Login using Provider state management](https://medium.com/flutter-community/flutter-firebase-login-using-provider-package-54ee4e5083c7)
 
 ## Operating System requirements
 * iOS 10.1 >
